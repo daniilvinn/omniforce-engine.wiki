@@ -64,8 +64,6 @@ Welcome to the Omniforce Engine documentation! Omniforce is a modern, high-perfo
 
 ### Advanced Topics
 - **[Custom Rendering](Custom-Rendering)** - Extending the rendering pipeline
-- **[Plugin System](Plugin-System)** - Creating engine extensions
-- **[Networking](Networking)** - Multiplayer and networking features
 
 ## 📖 API Reference
 
@@ -79,26 +77,22 @@ Welcome to the Omniforce Engine documentation! Omniforce is a modern, high-perfo
 
 - **[Basic Examples](Examples/Basic)** - Simple engine usage examples
 - **[Rendering Examples](Examples/Rendering)** - Graphics and rendering samples
-- **[Game Examples](Examples/Games)** - Complete game implementations
 - **[Sandbox Projects](Examples/Sandbox)** - Interactive development environments
 
 ## 🤝 Contributing
 
 - **[Contributing Guidelines](Contributing)** - How to contribute to the engine
 - **[Code Style](Code-Style)** - Coding standards and conventions
-- **[Testing](Testing)** - Testing framework and guidelines
 
 ## 📝 Changelog
 
 - **[Version History](Changelog)** - Engine updates and changes
-- **[Migration Guides](Migration-Guides)** - Upgrading between versions
 
 ## 🆘 Support
 
 - **[FAQ](FAQ)** - Frequently asked questions
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
-- **[Community](Community)** - Forums, Discord, and community resources
 
 ---
 
-**Need help?** Check out our [Getting Started](Getting-Started) guide or visit the [Community](Community) page for support.
+**Need help?** Check out Omniforce's [Getting Started](Getting-Started) guide or create an [Issue](Issues) for support.
